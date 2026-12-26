@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Upcoming talk: "On the Approximation Power of LiLaN for Simulating Stiff Nonlinear ODEs" at <a href="https://astroai-lab.de/">AstroAI-Lab</a>, Heidelberg University, November 4, 2026.
+Invited talk "On the Approximation Power of LiLaN for Simulating Stiff Nonlinear ODEs" at <a href="https://astroai-lab.de/">AstroAI-Lab</a>, Heidelberg University, November 4, 2026.
